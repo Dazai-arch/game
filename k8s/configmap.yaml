@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: games-config
+data:
+  APP_ENV: "production"
+  APP_MESSAGE: "Welcome! Config injected from a Kubernetes ConfigMap"
+  config.js: |
+    window.APP_CONFIG = { env: "production", message: "Welcome! Config injected from a Kubernetes ConfigMap" };

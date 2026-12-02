@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K8s Game Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎮 K8s Game Arcade</h1>
+  <p id="msg">Loading config…</p>
+  <span id="env" class="badge"></span> <span id="host" class="badge"></span>
+</header>
+<nav>
+  <button data-g="ttt" class="on">Tic-Tac-Toe</button>
+  <button data-g="mem">Memory Match</button>
+  <button data-g="snake">Snake</button>
+</nav>
+<main>
+  <section id="ttt">
+    <div id="tttBoard" class="grid3"></div>
+    <p id="tttInfo"></p><button id="tttReset">Restart</button>
+  </section>
+  <section id="mem" hidden>
+    <div id="memBoard" class="grid4"></div>
+    <p id="memInfo"></p><button id="memReset">Restart</button>
+  </section>
+  <section id="snake" hidden>
+    <canvas id="cv" width="300" height="300"></canvas>
+    <p id="snInfo">Arrow keys / buttons to move</p>
+    <div class="pad"><button data-d="U">▲</button><br>
+      <button data-d="L">◀</button><button data-d="D">▼</button><button data-d="R">▶</button></div>
+    <button id="snReset">Start / Restart</button>
+  </section>
+</main>
+<footer>Served by nginx on Kubernetes · config from ConfigMap</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
