@@ -5,6 +5,8 @@
 - Dockerfile  optional: build your own image
 - k8s/        configmap, secret, deployment, service, job, cronjob
 - run.sh      one-shot deploy (no image build)
+- rename.sh   ./rename.sh NEWNAME renames the app in all YAML files
+- STEPS.md    command list for the 8 tasks
 
 ## Run on Killercoda (Kubernetes Playground)
 1. Upload/extract: `unzip games-k8s-app.zip && cd games-k8s-app`
